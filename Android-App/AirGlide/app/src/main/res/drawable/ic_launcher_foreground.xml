@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sweeping Cyan Gesture Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M20,60 C35,30 75,30 90,45"
+        android:strokeWidth="6"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,70 C42,48 70,48 85,60"
+        android:strokeWidth="4"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.7" />
+    <!-- Smartwatch Body Contour -->
+    <path
+        android:fillColor="#FF2A2A2A"
+        android:pathData="M44,38 L64,38 C68,38 71,41 71,45 L71,63 C71,67 68,70 64,70 L44,70 C40,70 37,67 37,63 L37,45 C37,41 40,38 44,38 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#00E5FF" />
+    <!-- Glowing 'A' Symbol -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,44 L60,60 L57,60 L55.5,56 L52.5,56 L51,60 L48,60 Z M54,49 L53,53 L55,53 Z" />
+    <!-- Signal waves -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M92,35 C96,40 96,50 92,55"
+        android:strokeWidth="3"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M96,30 C102,38 102,52 96,60"
+        android:strokeWidth="3"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.6" />
+</vector>

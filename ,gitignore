@@ -1,0 +1,23 @@
+
+# Android and Gradle generated files
+.gradle/
+**/.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.iml
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private signing files and credentials
+*.jks
+*.keystore
+secrets.properties
